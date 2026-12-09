@@ -409,7 +409,7 @@ Rueda por el mundo (8 países), **Arcade** en pixel art, Ruleta flashback y **Pa
 
 ```bash
 # 1. Clona el repositorio
-git clone https://github.com/Nexus71226/-.git PMS
+git clone https://github.com/Nexus71226/PMS.git
 
 # 2. Abre Godot 4.7 → Importar → selecciona PMS/project.godot
 
