@@ -1,0 +1,48 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="PMS27"
+config/version="0.7.0"
+run/main_scene="res://escenas/intro/intro_estudio.tscn"
+config/features=PackedStringArray("4.7", "Mobile")
+run/max_fps=60
+boot_splash/bg_color=Color(0.9372549, 0.9372549, 0.9372549, 1)
+boot_splash/show_image=false
+config/icon="uid://dit33s1acw3vh"
+
+[autoload]
+
+Config="*res://scripts/autoload/config.gd"
+Transicion="*res://scripts/autoload/transicion.gd"
+Musica="*res://scripts/autoload/musica.gd"
+Sonidos="*res://scripts/autoload/sonidos.gd"
+
+[display]
+
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=4
+
+[gui]
+
+theme/custom_font="uid://dfkvxmww0nj65"
+
+[physics]
+
+common/physics_ticks_per_second=30
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.015686275, 0.08235294, 0.10980392, 1)

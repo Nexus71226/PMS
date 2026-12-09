@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://c6qgnf363xasq"]
+
+[ext_resource type="Texture2D" uid="uid://cln7p4f2nj8fb" path="res://recursos/imagenes/plantilla/carta_dorada.png" id="1_323tl"]
+[ext_resource type="Script" uid="uid://d0strr05k05se" path="res://escenas/plantilla/slot_carta.gd" id="1_fbgq1"]
+
+[node name="Control" type="Control" unique_id=643930159]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fbgq1")
+
+[node name="SlotCarta" type="TextureRect" parent="." unique_id=254657915]
+layout_mode = 0
+offset_right = 64.0
+offset_bottom = 89.0
+texture = ExtResource("1_323tl")
+expand_mode = 1
+stretch_mode = 5

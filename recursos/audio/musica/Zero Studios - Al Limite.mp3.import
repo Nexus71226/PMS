@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cmmhchdpptb08"
+path="res://.godot/imported/Zero Studios - Al Limite.mp3-4aa817de9a590ed3d945c4e86a10524d.mp3str"
+
+[deps]
+
+source_file="res://recursos/audio/musica/Zero Studios - Al Limite.mp3"
+dest_files=["res://.godot/imported/Zero Studios - Al Limite.mp3-4aa817de9a590ed3d945c4e86a10524d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

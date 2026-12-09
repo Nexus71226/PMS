@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cj1yeuufm6sva"
+path="res://.godot/imported/Zero Studios - Ultimo Minuto.mp3-fce63b41a53a5782237cd7b2a53a1b11.mp3str"
+
+[deps]
+
+source_file="res://recursos/audio/musica/Zero Studios - Ultimo Minuto.mp3"
+dest_files=["res://.godot/imported/Zero Studios - Ultimo Minuto.mp3-fce63b41a53a5782237cd7b2a53a1b11.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

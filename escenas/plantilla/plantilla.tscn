@@ -1,0 +1,120 @@
+[gd_scene format=3 uid="uid://c7obeu8xme2ml"]
+
+[ext_resource type="Script" uid="uid://w2jvx10vxypn" path="res://escenas/plantilla/plantilla.gd" id="1_sbaid"]
+[ext_resource type="Texture2D" uid="uid://0sxpyt08fjcl" path="res://recursos/imagenes/fondos/fondo_plantilla.png" id="2_2vw08"]
+[ext_resource type="PackedScene" uid="uid://c6qgnf363xasq" path="res://escenas/plantilla/slot_carta.tscn" id="3_2vw08"]
+
+[node name="Control" type="Control" unique_id=816938992]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_sbaid")
+
+[node name="Azul" type="ColorRect" parent="." unique_id=2038689814]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.039215688, 0.101960786, 0.22745098, 1)
+
+[node name="Fondo" type="TextureRect" parent="." unique_id=1995298184]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_2vw08")
+expand_mode = 1
+
+[node name="Formacion" type="Control" parent="." unique_id=1009742537]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -143.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Portero" parent="Formacion" unique_id=643930159 instance=ExtResource("3_2vw08")]
+layout_mode = 1
+offset_left = 544.0
+offset_top = 526.0
+offset_right = -544.0
+offset_bottom = -31.0
+
+[node name="Lateral I" parent="Formacion" unique_id=1530251412 instance=ExtResource("3_2vw08")]
+layout_mode = 1
+offset_left = 216.0
+offset_top = 431.0
+offset_right = -872.0
+offset_bottom = -126.0
+
+[node name="Central 1" parent="Formacion" unique_id=2095947605 instance=ExtResource("3_2vw08")]
+layout_mode = 1
+offset_left = 437.0
+offset_top = 437.0
+offset_right = -651.0
+offset_bottom = -120.0
+
+[node name="Central 2" parent="Formacion" unique_id=92709212 instance=ExtResource("3_2vw08")]
+layout_mode = 1
+offset_left = 650.0
+offset_top = 437.0
+offset_right = -438.0
+offset_bottom = -120.0
+
+[node name="Lateral D" parent="Formacion" unique_id=308719014 instance=ExtResource("3_2vw08")]
+layout_mode = 1
+offset_left = 872.0
+offset_top = 431.0
+offset_right = -216.0
+offset_bottom = -126.0
+
+[node name="Medio 1" parent="Formacion" unique_id=1688045289 instance=ExtResource("3_2vw08")]
+layout_mode = 1
+offset_left = 323.0
+offset_top = 250.0
+offset_right = -765.0
+offset_bottom = -307.0
+
+[node name="Medio 2" parent="Formacion" unique_id=523417785 instance=ExtResource("3_2vw08")]
+layout_mode = 1
+offset_left = 544.0
+offset_top = 250.0
+offset_right = -544.0
+offset_bottom = -307.0
+
+[node name="Medio 3" parent="Formacion" unique_id=1653383768 instance=ExtResource("3_2vw08")]
+layout_mode = 1
+offset_left = 764.0
+offset_top = 250.0
+offset_right = -324.0
+offset_bottom = -307.0
+
+[node name="Extremo I" parent="Formacion" unique_id=1885603443 instance=ExtResource("3_2vw08")]
+layout_mode = 1
+offset_left = 323.0
+offset_top = 67.0
+offset_right = -765.0
+offset_bottom = -490.0
+
+[node name="Delantero" parent="Formacion" unique_id=413009546 instance=ExtResource("3_2vw08")]
+layout_mode = 1
+offset_left = 544.0
+offset_top = 50.0
+offset_right = -544.0
+offset_bottom = -507.0
+
+[node name="Extremo D" parent="Formacion" unique_id=1664251168 instance=ExtResource("3_2vw08")]
+layout_mode = 1
+offset_left = 764.0
+offset_top = 67.0
+offset_right = -324.0
+offset_bottom = -490.0

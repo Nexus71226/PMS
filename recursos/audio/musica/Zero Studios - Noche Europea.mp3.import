@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bkkanyie6mit0"
+path="res://.godot/imported/Zero Studios - Noche Europea.mp3-3d77bd17326a0fd5f65a3566e3b9a6ad.mp3str"
+
+[deps]
+
+source_file="res://recursos/audio/musica/Zero Studios - Noche Europea.mp3"
+dest_files=["res://.godot/imported/Zero Studios - Noche Europea.mp3-3d77bd17326a0fd5f65a3566e3b9a6ad.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

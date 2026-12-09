@@ -1,0 +1,8 @@
+.godot/
+/android/
+/backups/
+/zips_version/
+*.apk
+*.aab
+*.keystore
+*.jks

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://115f4udfnoif"]
+
+[ext_resource type="Script" uid="uid://oopjtobej52j" path="res://escenas/tienda/tienda.gd" id="1_l7we4"]
+[ext_resource type="Texture2D" uid="uid://beumrqf8lewfq" path="res://recursos/imagenes/fondos/fondo_tienda.png" id="2_prnr6"]
+
+[node name="Control" type="Control" unique_id=2000866397]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l7we4")
+
+[node name="Fondo" type="TextureRect" parent="." unique_id=381394336]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_prnr6")
+expand_mode = 1
+stretch_mode = 6

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:c2pa="http://c2pa.org/manifest" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1308 750">
+  <!-- Generator: Adobe Illustrator 29.2.0, SVG Export Plug-In . SVG Version: 2.1.0 Build 108)  -->
+  <defs>
+    <style>
+      .st0, .st1, .st2 {
+        fill: #fff;
+      }
+
+      .st3 {
+        fill: url(#Degradado_sin_nombre_2);
+      }
+
+      .st4 {
+        fill: url(#Degradado_sin_nombre);
+      }
+
+      .st1 {
+        font-family: Arial-ItalicMT, Arial;
+        font-size: 21px;
+        font-style: italic;
+        letter-spacing: 0em;
+      }
+
+      .st1, .st2 {
+        isolation: isolate;
+      }
+
+      .st2 {
+        font-family: Arial-Black, Arial;
+        font-size: 229px;
+        font-weight: 800;
+      }
+
+      .st5 {
+        fill: #7ddde8;
+      }
+    </style>
+    <linearGradient id="Degradado_sin_nombre" data-name="Degradado sin nombre" x1="-112.6" y1="1139.1" x2="-111.6" y2="1139.1" gradientTransform="translate(33787 102898) scale(300 -90)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e5382f"/>
+      <stop offset=".6" stop-color="#e5382f" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#e5382f" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="Degradado_sin_nombre_2" data-name="Degradado sin nombre 2" x1="-112.6" y1="1139.3" x2="-111.6" y2="1139.3" gradientTransform="translate(35691 107726) scale(308 -94)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e5382f" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#e5382f" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#e5382f"/>
+    </linearGradient>
+  </defs>
+  <rect class="st5" width="1308" height="750"/>
+  <image width="1197" height="1823" transform="translate(799.6 19) scale(.4)" xlink:href="raphinha-fc-barcelona-la-liga-brazil-brazilian-footballers-uniqrenders.com.png"/>
+  <rect class="st4" y="330" width="300" height="90"/>
+  <rect class="st3" x="1000" y="582" width="308" height="94"/>
+  <text class="st2" transform="translate(56.9 225.3) scale(1) skewX(-12)"><tspan x="0" y="0">PLS 27</tspan></text>
+  <rect class="st0" x="60" y="560" width="76" height="6"/>
+  <rect class="st0" x="60" y="574" width="48" height="6"/>
+  <text class="st1" transform="translate(56 668)"><tspan x="0" y="0">PROFESIONAL LEGUE SOCCER 2027</tspan></text>
+</svg>

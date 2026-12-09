@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://doikpnbwkbqrw"
+path="res://.godot/imported/Zero Studios - Gloria.mp3-d3ed59b0c6d08ec038cd2fd6dea33e3a.mp3str"
+
+[deps]
+
+source_file="res://recursos/audio/musica/Zero Studios - Gloria.mp3"
+dest_files=["res://.godot/imported/Zero Studios - Gloria.mp3-d3ed59b0c6d08ec038cd2fd6dea33e3a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
